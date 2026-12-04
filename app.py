@@ -215,14 +215,18 @@ elif page == "Skills":
     c1, c2 = st.columns(2)
     with c1:
         st.subheader("Marketing & digital")
-        for x in ["Search Engine Optimization (SEO)","Google Ads","Social Media Marketing","Facebook, Instagram,"Content Strategy & Creation"]:
+        for x in ["Search Engine Optimization (SEO)","App Store Optimization (ASO)",
+                  "Google Ads","Inbound & Email Marketing","Social Media Marketing",
+                  "Facebook, Instagram, X/Twitter & LinkedIn","Content Strategy & Creation"]:
             st.markdown(f"- {x}")
         st.subheader("Productivity tools")
-        for x in ["Microsoft Excel","Google Analytics","Google Search Console"]:
+        for x in ["Microsoft Word","Microsoft Excel","Microsoft PowerPoint",
+                  "Google Analytics","Google Search Console"]:
             st.markdown(f"- {x}")
     with c2:
         st.subheader("Professional strengths")
-        for x in ["Communication,"Teamwork & collaboration",
+        for x in ["Communication & presentation","Teamwork & collaboration","Leadership",
+                  "Problem-solving","Adaptability","Time management","Project coordination",
                   "Strategic thinking","Creative & analytical thinking","Decision-making"]:
             st.markdown(f"- {x}")
         st.subheader("Areas currently developing")
